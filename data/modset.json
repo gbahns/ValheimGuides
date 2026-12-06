@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-05 11:53",
+    "generated":  "2026-12-05 22:44",
     "server":  {
                    "name":  null,
                    "world":  null,
@@ -265,7 +265,7 @@
                      "onServer":  false,
                      "description":  "Prevents drinking potions when you are at max of the stat the potion gives",
                      "website":  "",
-                     "thunderstore":  null,
+                     "thunderstore":  "https://thunderstore.io/c/valheim/p/sephalon/DontWastePotions/",
                      "hexium":  null
                  },
                  {
@@ -356,7 +356,7 @@
                      "onServer":  false,
                      "description":  "Shared version 13.0.3 of Json.NET from Newtonsoft, net45 package for use in Valheim mods. Maintained by the ValheimModding team.",
                      "website":  "https://github.com/Valheim-Modding/CommonPackages",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/ValheimModding/JsonDotNET/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/ValheimModding/JsonDotNET"
                  },
                  {
@@ -395,7 +395,7 @@
                      "onServer":  false,
                      "description":  "Horse mount and new items! You can tame it, You can ride it, You can attach the Horse Cart, You can breed it, Add armor to your horse!",
                      "website":  "https://discord.gg/jkcJCq2sK5",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/OdinPlus/OdinHorse/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/OdinPlus/OdinHorse"
                  },
                  {
@@ -473,7 +473,7 @@
                      "onServer":  false,
                      "description":  "Adjust the volume and activation range of portals or silence them completely",
                      "website":  "https://www.nexusmods.com/valheim/mods/1981/",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/Neobotics/QuietPortals/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/Neobotics/QuietPortals"
                  },
                  {
@@ -551,7 +551,7 @@
                      "onServer":  false,
                      "description":  "Adds a Day bed. When everyone naps in one during the day, time skips to nightfall. It refuses at night with jokes. Optional rules for all beds, like sleeping with enemies nearby. Server synced.",
                      "website":  "https://github.com/Ononononoki/SleepThroughDay",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/Onononoki/SleepThroughDay/",
+                     "thunderstore":  null,
                      "hexium":  null
                  },
                  {
@@ -655,7 +655,7 @@
                      "onServer":  false,
                      "description":  "Shared version 16.3.0 of YamlDotNet from Antoine Aubry and contributors, net47 package for use in Valheim mods. Maintained by the ValheimModding team.",
                      "website":  "https://github.com/Valheim-Modding/CommonPackages",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/ValheimModding/YamlDotNet/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/ValheimModding/YamlDotNet"
                  }
              ]
