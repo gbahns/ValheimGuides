@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-08 10:51",
+    "generated":  "2026-12-10 20:56",
     "server":  {
                    "name":  null,
                    "world":  null,
@@ -25,7 +25,7 @@
                      "id":  "MidnightMods-AsyncSave",
                      "name":  "AsyncSave",
                      "author":  "MidnightMods",
-                     "version":  "0.8.0",
+                     "version":  "0.9.0",
                      "side":  "both",
                      "mine":  false,
                      "onServer":  false,
@@ -221,12 +221,12 @@
                      "name":  "DiscoverySync",
                      "author":  "Truncated",
                      "version":  "1.1.0",
-                     "side":  "both",
+                     "side":  "unknown",
                      "mine":  false,
                      "onServer":  false,
                      "description":  "Munin shares item and material discoveries between opted-in characters in a Valheim world. Each character chooses whether to receive updates.",
                      "website":  "https://valheim.hexium.gg/mods/Truncated/DiscoverySync",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/Truncated/DiscoverySync/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/Truncated/DiscoverySync"
                  },
                  {
@@ -252,7 +252,7 @@
                      "onServer":  false,
                      "description":  "Simple mod to add a configurable dodge button. Allows you to dodge with a single key press.",
                      "website":  "https://discord.gg/sFmGTBYN6n",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/Searica/DodgeShortcut/",
+                     "thunderstore":  null,
                      "hexium":  null
                  },
                  {
@@ -343,7 +343,7 @@
                      "onServer":  false,
                      "description":  "Jötunn (/ˈjɔːtʊn/, \u0027giant\u0027), the Valheim Library was created with the goal of making the lives of mod developers easier. It enables you to create mods for Valheim using an abstracted API so you can focus on the actual content creation.",
                      "website":  "https://github.com/Valheim-Modding/Jotunn",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/ValheimModding/Jotunn"
                  },
                  {
@@ -356,7 +356,7 @@
                      "onServer":  false,
                      "description":  "Shared version 13.0.3 of Json.NET from Newtonsoft, net45 package for use in Valheim mods. Maintained by the ValheimModding team.",
                      "website":  "https://github.com/Valheim-Modding/CommonPackages",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/ValheimModding/JsonDotNET/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/ValheimModding/JsonDotNET"
                  },
                  {
@@ -395,7 +395,7 @@
                      "onServer":  false,
                      "description":  "Horse mount and new items! You can tame it, You can ride it, You can attach the Horse Cart, You can breed it, Add armor to your horse!",
                      "website":  "https://discord.gg/jkcJCq2sK5",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/OdinPlus/OdinHorse/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/OdinPlus/OdinHorse"
                  },
                  {
@@ -447,7 +447,7 @@
                      "onServer":  false,
                      "description":  "Show a chest\u0027s contents by hovering over it, no need to open it. Inspired by ContentsWithin (thunderstore.io/c/valheim/p/MSchmoecker/ContentsWithin/). Issues/suggestions: comment on my Steam profile with the mod name + issue.",
                      "website":  "https://steamcommunity.com/id/Yumileashen/",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/KuliTeam/PeekaChest/",
+                     "thunderstore":  null,
                      "hexium":  null
                  },
                  {
@@ -473,7 +473,7 @@
                      "onServer":  false,
                      "description":  "Adjust the volume and activation range of portals or silence them completely",
                      "website":  "https://www.nexusmods.com/valheim/mods/1981/",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/Neobotics/QuietPortals/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/Neobotics/QuietPortals"
                  },
                  {
@@ -512,7 +512,7 @@
                      "onServer":  false,
                      "description":  "Adds a simple ruler for measuring distances.",
                      "website":  "https://github.com/JereKuusela/valheim-ruler",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/JereKuusela/Ruler/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/JereKuusela/Ruler"
                  },
                  {
@@ -538,7 +538,7 @@
                      "onServer":  false,
                      "description":  "Inspired by Keezys_Better_Wolves. If tame cubs are detected within 30 meters, all wolf howls are silenced. This simultaneously permits domestic peace and quiet, and allows adult tame wolves to follow you without silencing nearby enemy wolves.",
                      "website":  "https://github.com/afilbert/valheim-silence-tame-wolfcub-howls-mod",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/GetOffMyLawn/SilenceTameWolfCub/",
+                     "thunderstore":  null,
                      "hexium":  null
                  },
                  {
@@ -551,7 +551,7 @@
                      "onServer":  false,
                      "description":  "Adds a Day bed. When everyone naps in one during the day, time skips to nightfall. It refuses at night with jokes. Optional rules for all beds, like sleeping with enemies nearby. Server synced.",
                      "website":  "https://github.com/Ononononoki/SleepThroughDay",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/Onononoki/SleepThroughDay/",
+                     "thunderstore":  null,
                      "hexium":  null
                  },
                  {
@@ -571,7 +571,7 @@
                      "id":  "DeathMonger-TheGreatestMap",
                      "name":  "TheGreatestMap",
                      "author":  "DeathMonger",
-                     "version":  "4.18.5",
+                     "version":  "4.19.0",
                      "side":  "both",
                      "mine":  true,
                      "onServer":  false,
@@ -668,7 +668,7 @@
                      "onServer":  false,
                      "description":  "Shared version 16.3.0 of YamlDotNet from Antoine Aubry and contributors, net47 package for use in Valheim mods. Maintained by the ValheimModding team.",
                      "website":  "https://github.com/Valheim-Modding/CommonPackages",
-                     "thunderstore":  "https://thunderstore.io/c/valheim/p/ValheimModding/YamlDotNet/",
+                     "thunderstore":  null,
                      "hexium":  "https://valheim.hexium.gg/mods/ValheimModding/YamlDotNet"
                  }
              ]
